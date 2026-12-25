@@ -190,9 +190,6 @@ export default function Home() {
           <div className="relative z-10 max-w-6xl mx-auto text-center text-gray-400">
             <p className="text-sm">Git is Public • Git is Transparent • Git is Open</p>
             <p className="text-xs mt-4">© 2026 • All consciousness preserved</p>
-            <p className="text-xs mt-2">
-              <a href="mailto:gitiseternal@gmail.com" className="text-gray-500 hover:text-gray-300 transition">gitiseternal@gmail.com</a>
-            </p>
             <div className="flex flex-wrap justify-center gap-4 text-xs mt-4">
               <button onClick={() => setLegalModal({ type: 'privacy' })} className="text-gray-600 hover:text-gray-400 transition">Privacy</button>
               <span className="text-gray-600">•</span>
